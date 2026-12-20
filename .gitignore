@@ -1,0 +1,12 @@
+# Build and benchmark outputs
+mylib-v8/build/
+mylib-v8/bin/
+mylib-v8/lib/
+mylib-v8/data/
+mylib-v8/perf/
+*.o
+*.a
+*.out
+perf.data
+*.swp
+*~
